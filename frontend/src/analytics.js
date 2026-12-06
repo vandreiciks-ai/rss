@@ -1,5 +1,5 @@
 /** Google tag loading, gated by the visitor's consent. Nothing loads before 'granted'. */
-const TAG_ID = 'G-2RM63WTLYM';
+const TAG_ID = 'G-NPPTY5LEEH';
 const KEY = 'rss_analytics_consent';
 
 let loaded = false;
