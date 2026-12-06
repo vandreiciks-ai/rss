@@ -177,7 +177,7 @@ const GROUPS = [
       },
       {
         q: 'Do you show ads or track me?',
-        a: 'There are no ads and no accounts. The anonymous cookie is used only to remember your feeds in this browser.',
+        a: 'There are no ads and no accounts. The anonymous cookie remembers your feeds in this browser. Google Analytics, which counts visits and pages, loads only if you accept it in the cookie banner; you can change this any time under Cookie settings at the bottom of the page.',
       },
     ],
   },

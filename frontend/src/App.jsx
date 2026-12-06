@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import LandingPage from './pages/LandingPage';
 import FaqPage from './pages/FaqPage';
 import ReaderApp from './components/ReaderApp';
+import ConsentBanner from './components/ConsentBanner';
+import { initAnalytics } from './analytics';
 import { currentRoute, interceptLinks, myHomePath, onLocationChange } from './router';
 import './App.css';
 
@@ -20,12 +22,20 @@ export default function App() {
   const [kind, setKind] = useState(() => resolveRoute().kind);
 
   useEffect(() => {
+    initAnalytics();
     const stopLinks = interceptLinks();
     const stopListening = onLocationChange(() => setKind(resolveRoute().kind));
     return () => { stopLinks(); stopListening(); };
   }, []);
 
-  if (kind === 'landing') return <LandingPage />;
-  if (kind === 'faq') return <FaqPage />;
-  return <ReaderApp />;
+  let page;
+  if (kind === 'landing') page = <LandingPage />;
+  else if (kind === 'faq') page = <FaqPage />;
+  else page = <ReaderApp />;
+  return (
+    <>
+      {page}
+      <ConsentBanner />
+    </>
+  );
 }
