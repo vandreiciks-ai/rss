@@ -1,0 +1,29 @@
+# Build output
+backend/target/
+backend/src/main/resources/static/
+frontend/node_modules/
+frontend/dist/
+
+# Local test files
+backend/apitest/out/
+backend/apitest/vite-check/
+backend/apitest/*.log
+backend/apitest/*.txt
+
+# GeoIP database (re-download with backend/geoip/update-dbip.ps1; the Docker build downloads it)
+backend/geoip/*.mmdb
+backend/geoip/*.gz
+
+# Secrets and editor files
+application-local.properties
+.env
+.idea/
+*.iml
+.vscode/
+
+# Local logs and test databases
+backend/build-*.txt
+backend/build.log
+backend/.jqwik-database
+frontend/install.log
+*.log

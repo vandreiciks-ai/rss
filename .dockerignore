@@ -1,0 +1,9 @@
+**/node_modules
+**/target
+frontend/dist
+backend/src/main/resources/static
+backend/apitest
+backend/geoip
+.git
+*.md
+deploy.bat

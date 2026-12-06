@@ -1,0 +1,442 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add jqwik test dependency and configuration properties": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586976189
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586984289
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587000816
+      }
+    ],
+    "2.1 Implement `TitleSimilarity`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586976574
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587004834
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587054318
+      }
+    ],
+    "2.3 Implement `Deduplicator`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586977554
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587059065
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587196814
+      }
+    ],
+    "2.5 Wire duplicate removal into `ArticleService`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586977800
+      },
+      {
+        "executionId": "b8e78b08-c316-4699-9558-1c21dcaf4114",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587390598
+      },
+      {
+        "executionId": "2fa86e7d-07ca-467b-b3d4-d7ffa355432c",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587726662
+      }
+    ],
+    "3. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586977915
+      },
+      {
+        "executionId": "3a19ddaa-1533-4cae-94a8-46c3ed907140",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587991615
+      }
+    ],
+    "4.1 Implement `LinkCleaner`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978032
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587005338
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587054608
+      }
+    ],
+    "4.3 Wire link cleanup into `FeedService.toArticle`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978146
+      },
+      {
+        "executionId": "b8e78b08-c316-4699-9558-1c21dcaf4114",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587390776
+      },
+      {
+        "executionId": "3a19ddaa-1533-4cae-94a8-46c3ed907140",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588014911
+      }
+    ],
+    "5.1 Implement `SourceCapSelector`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978273
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587006153
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587054738
+      }
+    ],
+    "5.3 Wire the cap into `ArticleService` Sections": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978414
+      },
+      {
+        "executionId": "3a19ddaa-1533-4cae-94a8-46c3ed907140",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588015023
+      },
+      {
+        "executionId": "3a19ddaa-1533-4cae-94a8-46c3ed907140",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588048976
+      }
+    ],
+    "6. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978603
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588610931
+      }
+    ],
+    "7.1 Add the `FeedRules` model": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978714
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587006489
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587055139
+      }
+    ],
+    "7.2 Implement `FeedRuleEngine` and `RawEntry`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978814
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587059166
+      },
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587196936
+      }
+    ],
+    "7.7 Wire rules into `FeedService.storeEntries` and `toArticle`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586978946
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588611617
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588697514
+      }
+    ],
+    "7.9 Add `FeedRulesDto`, validation and the admin API": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979055
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588697644
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588767633
+      }
+    ],
+    "7.11 Keep rules stable across seeding": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979172
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588768441
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588803331
+      }
+    ],
+    "7.13 Add frontend API methods for rules": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979295
+      },
+      {
+        "executionId": "b8e78b08-c316-4699-9558-1c21dcaf4114",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587390889
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588805193
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588817259
+      }
+    ],
+    "7.14 Build the Feed_Rules form in `FeedManager.jsx`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979415
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588818114
+      },
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589033965
+      }
+    ],
+    "8. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979540
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589219561
+      }
+    ],
+    "9.1 Add `KeywordTopics` and startup validation": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979661
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589219959
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589260465
+      }
+    ],
+    "9.2 Integrate keyword topics into `ArticleService`": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979772
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589260566
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589319769
+      }
+    ],
+    "9.3 Include keyword topics in the sitemap": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586979897
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589320417
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589360393
+      }
+    ],
+    "10.1 Verify visitor privacy and defaults": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586980048
+      },
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589360644
+      },
+      {
+        "executionId": "f6e7c196-0f64-4248-8687-286a6dcb7217",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795675762256
+      }
+    ],
+    "10.2 Confirm configuration documentation": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586980163
+      },
+      {
+        "executionId": "f6e7c196-0f64-4248-8687-286a6dcb7217",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795675762872
+      },
+      {
+        "executionId": "f6e7c196-0f64-4248-8687-286a6dcb7217",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795675781710
+      }
+    ],
+    "11. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795586980299
+      }
+    ],
+    "1. Project setup and configuration": [
+      {
+        "executionId": "d69b1ebf-360b-4f00-8f82-0e9612cbd3e8",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587000935
+      }
+    ],
+    "2. Cross-source duplicate removal (Requirement 1)": [
+      {
+        "executionId": "2fa86e7d-07ca-467b-b3d4-d7ffa355432c",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795587726889
+      }
+    ],
+    "4. Tracking-parameter link cleanup (Requirement 2)": [
+      {
+        "executionId": "3a19ddaa-1533-4cae-94a8-46c3ed907140",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588015159
+      }
+    ],
+    "5. Per-source card limit (Requirement 3)": [
+      {
+        "executionId": "3a19ddaa-1533-4cae-94a8-46c3ed907140",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795588049146
+      }
+    ],
+    "7. Per-feed rules (Requirement 4)": [
+      {
+        "executionId": "3cd3fa26-88d5-4e79-a1ac-0aa938273430",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589034123
+      }
+    ],
+    "9. Keyword topics (Requirement 5)": [
+      {
+        "executionId": "62eeef81-cbef-428a-9a86-b40229896184",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795589360906
+      }
+    ],
+    "10. Compatibility and operations (Requirement 6)": [
+      {
+        "executionId": "f6e7c196-0f64-4248-8687-286a6dcb7217",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795675782032
+      }
+    ]
+  }
+}

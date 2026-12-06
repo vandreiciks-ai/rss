@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.vscode/
+application-local.properties
+apitest/out/
+build.log
+# GeoIP database (8 MB, re-download with geoip/update-dbip.ps1)
+geoip/*.mmdb
+geoip/*.gz
+# Frontend build output bundled into the WAR (frontend: npm run build)
+src/main/resources/static/

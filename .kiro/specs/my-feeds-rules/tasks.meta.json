@@ -1,0 +1,430 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add Phase 1 configuration properties": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995213
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681009871
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681022198
+      }
+    ],
+    "2.1 Add the `dateFromFeed` column to `Article`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995357
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681026421
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681087321
+      }
+    ],
+    "2.2 Set `dateFromFeed` in `FeedService.toArticle`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995450
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681095087
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681151421
+      }
+    ],
+    "3.1 Add `FeedRulesJsonConverter`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995539
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681027227
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681087443
+      }
+    ],
+    "3.2 Add the `rules` column to `Subscription`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995624
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681095199
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681151709
+      }
+    ],
+    "4.1 Extract `FeedRulesValidation`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995711
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681028431
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681088037
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995804
+      }
+    ],
+    "6.1 Implement `MyFeedFilter.applyRules`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680995955
+      }
+    ],
+    "6.3 Add the three-argument `Deduplicator.removeNearDuplicates` overload": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996057
+      }
+    ],
+    "7.1 Implement `SubscriptionRulesLoader.loadByVisitor`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996149
+      }
+    ],
+    "8.1 Rewrite `MyFeedService.sections` to apply rules, dedup and cap": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996244
+      }
+    ],
+    "9.1 Rewrite `MyFeedService.articles` with a chunked backfill loop": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996338
+      }
+    ],
+    "10. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996433
+      }
+    ],
+    "11.1 Add `MyFeedService.getRules` and `updateRules`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996525
+      }
+    ],
+    "11.3 Add `GET`/`PUT /api/me/feeds/{feedId}/rules` to `MyFeedController`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996621
+      }
+    ],
+    "12.1 Extract `FeedRulesForm` into its own component": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996717
+      }
+    ],
+    "12.2 Add `getMyFeedRules`/`updateMyFeedRules` to `rssService.js`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996809
+      }
+    ],
+    "12.3 Add the \"Rules\" button and form to `MyFeedsManager.jsx`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996903
+      }
+    ],
+    "13.1 Update `VisitorPrivacyRepositoryTest`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680996997
+      }
+    ],
+    "13.2 Update `VisitorPrivacyAndDefaultsTest`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997099
+      }
+    ],
+    "14.1 Write a legacy-row compatibility test": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997196
+      }
+    ],
+    "15. Checkpoint - Ensure the backend builds and the My feeds Rules button works": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997284
+      }
+    ],
+    "16.1 Add the `TopicLink` entity": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997379
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681029268
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681088846
+      }
+    ],
+    "16.2 Add `TopicLinkRepository`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997483
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681095740
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681152373
+      }
+    ],
+    "16.3 Add Phase 2 configuration properties": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997595
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681096926
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681153168
+      }
+    ],
+    "17.1 Implement token generation and `getOrCreate`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997685
+      }
+    ],
+    "17.2 Implement `regenerate` and `resolve`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997780
+      }
+    ],
+    "17.3 Implement `recordAccess`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680997875
+      }
+    ],
+    "18.1 Implement `XmlText.escape`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998050
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681030030
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681089623
+      }
+    ],
+    "18.2 Implement `RenderItem` and `FeedRenderer`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998138
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681097724
+      },
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681154057
+      }
+    ],
+    "19. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998224
+      }
+    ],
+    "20.1 Implement the controller's three endpoints": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998321
+      }
+    ],
+    "21.1 Extend `CorsConfig`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998460
+      }
+    ],
+    "21.2 Extend `SitemapController.robots()`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998563
+      }
+    ],
+    "21.3 Extend `VisitorCleanup` to delete orphaned `TopicLink` rows": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998669
+      }
+    ],
+    "22.1 Add `TopicLinkController`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998772
+      }
+    ],
+    "22.3 Add `getTopicLinks`/`regenerateTopicLinks` to `rssService.js`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998877
+      }
+    ],
+    "22.4 Add a \"Links\" action per topic in `MyFeedsManager.jsx`": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680998976
+      }
+    ],
+    "23. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795680999078
+      }
+    ],
+    "1. Project setup and configuration": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681022345
+      }
+    ],
+    "4. Shared rules validation (Requirement 1.6, 1.7)": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681088147
+      }
+    ],
+    "2. Date_From_Feed flag (Requirement 4)": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681151608
+      }
+    ],
+    "3. Subscription rules storage (Requirement 1, 5)": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681151933
+      }
+    ],
+    "16. Phase 2 setup: `TopicLink` entity and repository (Requirement 7)": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681153278
+      }
+    ],
+    "18. `FeedRenderer`, `RenderItem` and `XmlText` (Requirement 7.1, 7.6, 7.12)": [
+      {
+        "executionId": "ad557981-c548-47ed-adbb-a200f3ad553a",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795681154159
+      }
+    ]
+  }
+}

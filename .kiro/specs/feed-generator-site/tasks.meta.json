@@ -1,0 +1,525 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add generator configuration properties": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936008584
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936021131
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936081598
+      }
+    ],
+    "2.1 Create `com.rss.feed.generator.InputResolver` with `InputKind`, `SearchRegion`, `Resolution` and `classify(String input, SearchRegion defaultRegion)`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936008683
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936022009
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936082311
+      }
+    ],
+    "3.1 Add `addWithUniqueTopic(Visitor visitor, String url, String desiredTopic)` to `MyFeedService`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936008770
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936023215
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936083114
+      }
+    ],
+    "4.1 Add `GenerateDtos`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936008899
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936024022
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936084315
+      }
+    ],
+    "5.1 Add `POST /api/generate/resolve`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936008985
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936085127
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936181509
+      }
+    ],
+    "5.2 Add `GET /api/generate/preview`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936009109
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936086334
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936182094
+      }
+    ],
+    "5.3 Add `POST /api/generate/feeds`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936009207
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936087113
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936182901
+      }
+    ],
+    "6. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936009322
+      }
+    ],
+    "7.1 Add frontend `generateService`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936009725
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936087948
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936184098
+      }
+    ],
+    "8.1 Create `frontend/src/components/LinkRow.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936009857
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936089114
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936184902
+      }
+    ],
+    "8.2 Create `frontend/src/components/ResultFeed.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936009978
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936186138
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936255210
+      }
+    ],
+    "8.3 Create `frontend/src/components/Generator.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010075
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936186923
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936255995
+      }
+    ],
+    "9. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010176
+      }
+    ],
+    "10.1 Create `com.rss.service.Catalog` with `Entry` records and `CATEGORIES`, reusing `DefaultFeeds` entries where an equivalent main feed already exists": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010256
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936188163
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936257208
+      }
+    ],
+    "10.2 Add `GET /api/catalog` to `GenerateController`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010345
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936211532
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936258398
+      }
+    ],
+    "11.1 Create `frontend/src/components/Catalog.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010520
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936259250
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936495181
+      }
+    ],
+    "12.1 Create `frontend/src/components/Builder.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010611
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936259997
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936495282
+      }
+    ],
+    "12.2 Wire per-source rules and the shared Public_Link into `Builder.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010693
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936261189
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936495448
+      }
+    ],
+    "13.1 Create `frontend/src/pages/LandingPage.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010787
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936499100
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936650334
+      }
+    ],
+    "13.2 Add SEO tags for the Landing Page": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010875
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936501893
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936651032
+      }
+    ],
+    "14.1 Update `frontend/src/router.js`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936010967
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936499894
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936651841
+      }
+    ],
+    "14.2 Split `App.jsx` into `ReaderApp` and wire `main.jsx`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936011068
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936501091
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936653077
+      }
+    ],
+    "14.3 Update `com.rss.controller.SpaController`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936011170
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936261999
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936496293
+      }
+    ],
+    "15.1 Update `com.rss.controller.SitemapController`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936011264
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936263199
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936497096
+      }
+    ],
+    "15.2 Update the `robots.txt` body in `SitemapController`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936011354
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936264030
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936498293
+      }
+    ],
+    "16.1 Confirm base-URL usage and document the production setting": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936011447
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936503095
+      },
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936653703
+      }
+    ],
+    "17. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936011584
+      }
+    ],
+    "1. Project setup": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936081798
+      }
+    ],
+    "2. Implement `InputResolver` (pure classification)": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936082426
+      }
+    ],
+    "3. Implement `MyFeedService.addWithUniqueTopic`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936083254
+      }
+    ],
+    "4. Generator DTOs": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936084414
+      }
+    ],
+    "5. Implement `GenerateController`": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936183004
+      }
+    ],
+    "7. Frontend generator service and UI": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936184199
+      }
+    ],
+    "8. Build the Generator tab UI": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936256153
+      }
+    ],
+    "10. Implement the Catalog backend resource": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936258495
+      }
+    ],
+    "11. Build the Catalog UI": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936495615
+      }
+    ],
+    "15. Update sitemap and robots.txt": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936498406
+      }
+    ],
+    "13. Build the Landing Page shell": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936651173
+      }
+    ],
+    "14. Relocate the Reader area to \"/reader\"": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936653205
+      }
+    ],
+    "16. Deployment documentation": [
+      {
+        "executionId": "e99146f6-a241-4f75-b285-ee5f1b330a8f",
+        "chatSessionId": "sess_c265218c-9b93-412a-962d-f86284a24431",
+        "timestamp": 1795936653819
+      }
+    ]
+  }
+}
