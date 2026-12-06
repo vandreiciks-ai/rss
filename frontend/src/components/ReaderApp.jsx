@@ -6,6 +6,7 @@ import MyFeedsManager from './MyFeedsManager';
 import BrandLogo from './BrandLogo';
 import { currentRoute, homePath, myHomePath, onLocationChange } from '../router';
 import { openConsentSettings } from '../analytics';
+import { installScrollMemory, restoreScroll, takeSavedScroll } from '../scrollMemory';
 import '../App.css';
 
 /** The visitor's own feeds: the My feeds page (/my) and its topic and feed pages. */
@@ -16,6 +17,7 @@ export default function ReaderApp() {
   const [route, setRoute] = useState(currentRoute);
   const [manageOpen, setManageOpen] = useState(false);
   const autoOpened = useRef(false);
+  const scrollRestored = useRef(false);
 
   const isMyHome = route.kind === 'my-home';
 
@@ -34,6 +36,15 @@ export default function ReaderApp() {
   useEffect(() => {
     if (isMyHome) document.title = 'My feeds – RSS Feed Screen';
   }, [isMyHome]);
+
+  useEffect(() => installScrollMemory(), []);
+
+  // After the first successful load of the My feeds page, return to the saved scroll position.
+  useEffect(() => {
+    if (!isMyHome || loading || error || scrollRestored.current) return;
+    scrollRestored.current = true;
+    restoreScroll(takeSavedScroll());
+  }, [isMyHome, loading, error, mySections]);
 
   const load = useCallback(async () => {
     try {

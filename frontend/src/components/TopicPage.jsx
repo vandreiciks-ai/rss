@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { restoreScroll, takeSavedScroll } from '../scrollMemory';
 import rssService from '../services/rssService';
 import ArticleCard from './ArticleCard';
 import { myHomePath } from '../router';
@@ -16,6 +17,8 @@ export default function TopicPage({ kind, name }) {
   const [hasMore, setHasMore] = useState(true);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const savedScroll = useRef(undefined);
+  if (savedScroll.current === undefined) savedScroll.current = takeSavedScroll();
 
   const loadPage = useCallback(async (pageToLoad) => {
     setLoading(true);
@@ -40,8 +43,15 @@ export default function TopicPage({ kind, name }) {
 
   useEffect(() => {
     loadPage(0);
-    window.scrollTo(0, 0);
+    if (savedScroll.current === null) window.scrollTo(0, 0);
   }, [loadPage]);
+
+  // Back from an article: return to the saved position once the first page has rendered.
+  useEffect(() => {
+    if (savedScroll.current === null || loading || articles.length === 0) return;
+    restoreScroll(savedScroll.current);
+    savedScroll.current = null;
+  }, [loading, articles]);
 
   const isTopic = kind === 'my-topic';
   const groups = new Set(articles.map((a) => (isTopic ? a.sourceName : a.topic))).size;

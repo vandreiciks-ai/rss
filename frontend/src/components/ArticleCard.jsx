@@ -68,7 +68,7 @@ export default function ArticleCard({ article, showTime = false, showTopic = fal
       )}
       <div className="card-body">
         <h3 className="card-title">
-          <a className="card-link" href={article.link} target="_blank" rel="noopener noreferrer">
+          <a className="card-link" href={article.link} rel="noopener noreferrer">
             {article.title}
           </a>
         </h3>
