@@ -1,5 +1,5 @@
 /** Google tag loading, gated by the visitor's consent. Nothing loads before 'granted'. */
-const TAG_ID = 'GTM-NPTJQLR9';
+const TAG_ID = 'G-2RM63WTLYM';
 const KEY = 'rss_analytics_consent';
 
 let loaded = false;
@@ -44,10 +44,11 @@ export function loadAnalytics() {
     ad_personalization: 'denied',
   });
   gtag('js', new Date());
+  gtag('config', TAG_ID);
 
   const script = document.createElement('script');
   script.async = true;
-  script.src = `https://www.googletagmanager.com/gtm.js?id=${TAG_ID}`;
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${TAG_ID}`;
   document.head.appendChild(script);
 }
 
