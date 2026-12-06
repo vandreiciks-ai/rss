@@ -1,0 +1,53 @@
+# Render Blueprint for rssfeedscreen.com: MySQL private service + the web app (Dockerfile at repo root).
+# Render dashboard: New -> Blueprint -> pick this repo (branch master).
+services:
+  - type: pserv
+    name: rss-mysql
+    runtime: docker
+    repo: https://github.com/render-examples/mysql
+    branch: main
+    region: frankfurt
+    plan: starter
+    disk:
+      name: mysql
+      mountPath: /var/lib/mysql
+      sizeGB: 10
+    envVars:
+      - key: MYSQL_DATABASE
+        value: rss_reader
+      - key: MYSQL_USER
+        value: rss
+      - key: MYSQL_PASSWORD
+        generateValue: true
+      - key: MYSQL_ROOT_PASSWORD
+        generateValue: true
+
+  - type: web
+    name: rss-web
+    runtime: docker
+    branch: master
+    region: frankfurt
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health
+    autoDeploy: true
+    envVars:
+      - key: DB_HOST
+        fromService:
+          type: pserv
+          name: rss-mysql
+          property: host
+      # Spring resolves ${DB_HOST} inside this value at startup
+      - key: DB_URL
+        value: jdbc:mysql://${DB_HOST}:3306/rss_reader?useUnicode=true&characterEncoding=UTF-8&allowPublicKeyRetrieval=true&useSSL=false
+      - key: DB_USERNAME
+        value: rss
+      - key: DB_PASSWORD
+        fromService:
+          type: pserv
+          name: rss-mysql
+          envVarKey: MYSQL_PASSWORD
+      - key: RSS_ADMIN_TOKEN
+        generateValue: true
+      - key: RSS_SITE_BASE_URL
+        value: https://rssfeedscreen.com
