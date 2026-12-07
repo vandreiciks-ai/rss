@@ -19,10 +19,13 @@ import com.rss.repository.SubscriptionRepository;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -115,6 +118,18 @@ public class MyFeedService {
         s.setTitle(blankToNull(title));
         s.setTopic(topic == null || topic.isBlank() ? DEFAULT_TOPIC : topic.trim());
         s.setCreatedAt(Instant.now());
+        // New feeds go last. Older rows without an order are numbered first, so they keep their place above it.
+        List<Subscription> existing = new ArrayList<>(
+                subscriptionRepository.findByVisitorIdOrderByTopicAscCreatedAtAsc(visitor.getId()));
+        existing.sort(VISITOR_ORDER);
+        if (existing.stream().anyMatch(e -> e.getSortOrder() == null)) {
+            for (int i = 0; i < existing.size(); i++) {
+                existing.get(i).setSortOrder(i + 1);
+            }
+            subscriptionRepository.saveAll(existing);
+        }
+        int maxOrder = existing.stream().mapToInt(e -> e.getSortOrder() == null ? 0 : e.getSortOrder()).max().orElse(0);
+        s.setSortOrder(maxOrder + 1);
         return toDto(subscriptionRepository.save(s), feed);
     }
 
@@ -177,8 +192,59 @@ public class MyFeedService {
                 .orElseThrow(() -> new NoSuchElementException("You don't follow this feed"));
     }
 
+    /** The visitor's own order: sortOrder, then creation time, then id; unset values last. */
+    static final Comparator<Subscription> VISITOR_ORDER = Comparator
+            .comparing(Subscription::getSortOrder, Comparator.nullsLast(Comparator.<Integer>naturalOrder()))
+            .thenComparing(Subscription::getCreatedAt, Comparator.nullsLast(Comparator.<Instant>naturalOrder()))
+            .thenComparing(Subscription::getId, Comparator.nullsLast(Comparator.<Long>naturalOrder()));
+
+    /**
+     * Subscriptions whose feed id is in {@code feedIds}, in that order (unknown ids and duplicates skipped),
+     * followed by the remaining ones in {@link #VISITOR_ORDER}. Returns a new list.
+     */
+    static List<Subscription> applyOrder(List<Subscription> current, List<Long> feedIds) {
+        Map<Long, Subscription> byFeed = new HashMap<>();
+        for (Subscription s : current) {
+            byFeed.putIfAbsent(s.getFeedId(), s);
+        }
+        List<Subscription> out = new ArrayList<>(current.size());
+        Set<Long> used = new HashSet<>();
+        for (Long id : feedIds) {
+            Subscription s = id == null ? null : byFeed.get(id);
+            if (s != null && used.add(id)) {
+                out.add(s);
+            }
+        }
+        List<Subscription> rest = new ArrayList<>();
+        for (Subscription s : current) {
+            if (!used.contains(s.getFeedId())) {
+                rest.add(s);
+            }
+        }
+        rest.sort(VISITOR_ORDER);
+        out.addAll(rest);
+        return out;
+    }
+
+    /** Saves the visitor's order of feeds (1..n) and returns the feeds in that order. */
+    @Transactional
+    public List<MyFeedDto> reorder(Visitor visitor, List<Long> feedIds) {
+        if (feedIds == null || feedIds.size() > 1000) {
+            throw new IllegalArgumentException("feedIds is required");
+        }
+        List<Subscription> ordered = applyOrder(
+                subscriptionRepository.findByVisitorIdOrderByTopicAscCreatedAtAsc(visitor.getId()), feedIds);
+        for (int i = 0; i < ordered.size(); i++) {
+            ordered.get(i).setSortOrder(i + 1);
+        }
+        subscriptionRepository.saveAll(ordered);
+        return list(visitor);
+    }
+
     public List<MyFeedDto> list(Visitor visitor) {
-        List<Subscription> subs = subscriptionRepository.findByVisitorIdOrderByTopicAscCreatedAtAsc(visitor.getId());
+        List<Subscription> subs = new ArrayList<>(
+                subscriptionRepository.findByVisitorIdOrderByTopicAscCreatedAtAsc(visitor.getId()));
+        subs.sort(VISITOR_ORDER);
         Map<Long, Feed> feeds = feedsById(subs);
         return subs.stream()
                 .filter(s -> feeds.containsKey(s.getFeedId()))
@@ -188,7 +254,9 @@ public class MyFeedService {
 
     /** One section per topic the visitor chose, newest articles with images first. */
     public List<SectionDto> sections(Visitor visitor, int limit) {
-        List<Subscription> subs = subscriptionRepository.findByVisitorIdOrderByTopicAscCreatedAtAsc(visitor.getId());
+        List<Subscription> subs = new ArrayList<>(
+                subscriptionRepository.findByVisitorIdOrderByTopicAscCreatedAtAsc(visitor.getId()));
+        subs.sort(VISITOR_ORDER);
         Map<Long, Feed> feeds = feedsById(subs);
         Map<String, List<Subscription>> byTopic = subs.stream()
                 .collect(Collectors.groupingBy(Subscription::getTopic, LinkedHashMap::new, Collectors.toList()));

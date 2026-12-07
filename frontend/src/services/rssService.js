@@ -133,6 +133,11 @@ const rssService = {
     return request(axios.put(`${API_BASE_URL}/me/feeds/${feedId}/rules`, rules));
   },
 
+  /** Saves the order of my feeds. Returns my feeds in the new order. */
+  reorderMyFeeds(feedIds) {
+    return request(axios.put(`${API_BASE_URL}/me/feeds/order`, { feedIds }));
+  },
+
   /** Output links of one of my topics: { topic, rssUrl, atomUrl, jsonUrl }. */
   getTopicLinks(topic) {
     return request(axios.get(`${API_BASE_URL}/me/topics/${encodeURIComponent(topic)}/links`));

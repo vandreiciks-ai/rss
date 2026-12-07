@@ -32,6 +32,10 @@ public class Subscription {
     @Column(nullable = false)
     private Instant createdAt;
 
+    /** The visitor's own order (1 = first); null for rows created before ordering existed. */
+    @Column(name = "sort_order")
+    private Integer sortOrder;
+
     /**
      * The visitor's own quality rules, stored as JSON in one column. FeedRules is also an
      * @Embeddable, so @Basic makes explicit that this is a converted basic attribute.
@@ -57,6 +61,9 @@ public class Subscription {
 
     public Instant getCreatedAt() { return createdAt; }
     public void setCreatedAt(Instant createdAt) { this.createdAt = createdAt; }
+
+    public Integer getSortOrder() { return sortOrder; }
+    public void setSortOrder(Integer sortOrder) { this.sortOrder = sortOrder; }
 
     public FeedRules getRules() {
         if (rules == null) rules = new FeedRules();

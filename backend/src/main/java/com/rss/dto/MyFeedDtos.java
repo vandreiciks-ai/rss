@@ -17,6 +17,10 @@ public final class MyFeedDtos {
             @Size(max = 100) String topic) {
     }
 
+    /** The visitor's chosen order of their feeds, as feed ids. */
+    public record ReorderRequest(java.util.List<Long> feedIds) {
+    }
+
     /** The visitor's plan and how much of it is used. */
     public record PlanDto(String plan, int maxFeeds, int usedFeeds) {
     }

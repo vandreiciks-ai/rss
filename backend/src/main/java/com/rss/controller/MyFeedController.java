@@ -4,6 +4,7 @@ import com.rss.dto.ArticleDto;
 import com.rss.dto.MyFeedDtos.AddMyFeedRequest;
 import com.rss.dto.MyFeedDtos.MyFeedDto;
 import com.rss.dto.MyFeedDtos.PlanDto;
+import com.rss.dto.MyFeedDtos.ReorderRequest;
 import org.springframework.http.CacheControl;
 import com.rss.dto.FeedRulesDto;
 import com.rss.dto.SectionDto;
@@ -64,6 +65,13 @@ public class MyFeedController {
         myFeedService.checkAddAllowed(regionService.clientIp(request));
         return myFeedService.add(visitorService.currentOrCreate(request, response),
                 body.url(), body.title(), body.topic());
+    }
+
+    @PutMapping("/feeds/order")
+    public List<MyFeedDto> reorder(@RequestBody ReorderRequest body, HttpServletRequest request) {
+        return visitorService.current(request)
+                .map(v -> myFeedService.reorder(v, body == null ? null : body.feedIds()))
+                .orElse(List.of());
     }
 
     @DeleteMapping("/feeds/{feedId}")

@@ -99,6 +99,15 @@ export default function MyFeedsManager({ onChanged, onClose }) {
     }
   };
 
+  const move = (index, delta) => {
+    const target = index + delta;
+    if (target < 0 || target >= feeds.length) return;
+    const next = [...feeds];
+    [next[index], next[target]] = [next[target], next[index]];
+    setFeeds(next);
+    run(() => rssService.reorderMyFeeds(next.map((f) => f.feedId)));
+  };
+
   const submit = (e) => {
     e.preventDefault();
     run(async () => {
@@ -187,17 +196,22 @@ export default function MyFeedsManager({ onChanged, onClose }) {
       )}
 
       {feeds.length > 0 ? (
+        <>
         <table className="feed-table">
           <thead>
             <tr><th>Source</th><th>Topic</th><th>Status</th><th><span className="sr-only">Actions</span></th></tr>
           </thead>
           <tbody>
-            {feeds.map((f) => (
+            {feeds.map((f, i) => (
               <tr key={f.feedId}>
                 <td title={f.url}><a className="link" href={myFeedPath(f.feedId)}>{f.title}</a></td>
                 <td>{f.topic}</td>
                 <td>{f.lastError ? <span className="error" title={f.lastError}>Error</span> : 'Active'}</td>
                 <td className="row-actions">
+                  <button type="button" className="btn btn-icon" disabled={busy || i === 0}
+                          aria-label={`Move ${f.title} up`} title="Move up" onClick={() => move(i, -1)}>↑</button>
+                  <button type="button" className="btn btn-icon" disabled={busy || i === feeds.length - 1}
+                          aria-label={`Move ${f.title} down`} title="Move down" onClick={() => move(i, 1)}>↓</button>
                   <button type="button" className="btn" disabled={busy}
                           onClick={() => setRulesFeed(f)}>
                     Rules
@@ -211,6 +225,8 @@ export default function MyFeedsManager({ onChanged, onClose }) {
             ))}
           </tbody>
         </table>
+        <p className="manager-note">Use ↑ and ↓ to set the order. Topics appear on My feeds in the order of their first feed.</p>
+        </>
       ) : (
         <p className="empty">You haven't added any feeds yet.</p>
       )}
