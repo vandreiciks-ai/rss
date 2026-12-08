@@ -108,6 +108,14 @@ export default function MyFeedsManager({ onChanged, onClose }) {
     run(() => rssService.reorderMyFeeds(next.map((f) => f.feedId)));
   };
 
+  const remove = (feed) => {
+    const lastInTopic = feeds.filter((x) => x.topic === feed.topic).length === 1;
+    const message = `Remove "${feed.title}" from your feeds? Its rules will be deleted.`
+      + (lastInTopic ? ` It is the only feed in "${feed.topic}", so that section and its public links will be empty.` : '');
+    if (!window.confirm(message)) return;
+    run(() => rssService.removeMyFeed(feed.feedId));
+  };
+
   const submit = (e) => {
     e.preventDefault();
     run(async () => {
@@ -217,7 +225,8 @@ export default function MyFeedsManager({ onChanged, onClose }) {
                     Rules
                   </button>
                   <button type="button" className="btn" disabled={busy}
-                          onClick={() => run(() => rssService.removeMyFeed(f.feedId))}>
+                          aria-label={`Remove ${f.title}`}
+                          onClick={() => remove(f)}>
                     Remove
                   </button>
                 </td>
