@@ -95,11 +95,11 @@ export default function Generator({ initialInput = '', prefillSeq = 0, onCreated
   return (
     <div className="generator">
       <form className="generator-form" onSubmit={submit} aria-busy={busy}>
-        <label className="generator-label" htmlFor="generator-input">Website, feed or YouTube channel</label>
+        <label className="generator-label" htmlFor="generator-input">Website, feed, YouTube or Telegram channel</label>
         <div className="generator-row">
           <input id="generator-input" ref={inputRef} className="generator-input" type="text"
                  maxLength={500} value={input} disabled={busy}
-                 placeholder="Paste a website, feed URL or YouTube channel"
+                 placeholder="Paste a website, feed URL, YouTube or Telegram channel"
                  aria-describedby="generator-help"
                  onChange={(e) => setInput(e.target.value)} />
           <button type="submit" className="btn btn-primary" disabled={busy || isFull || !input.trim()}>
@@ -111,7 +111,7 @@ export default function Generator({ initialInput = '', prefillSeq = 0, onCreated
         )}
         {isFull && <p className="plan-usage-note" role="status">{FEED_LIMIT_NOTE}</p>}
         <p id="generator-help" className="manager-note">
-          Examples: bbc.co.uk, theverge.com, youtube.com/@NASA
+          Examples: bbc.co.uk, theverge.com, youtube.com/@NASA, t.me/telegram
         </p>
       </form>
 

@@ -5,6 +5,7 @@ const ALL = 'All';
 
 const HELPER_HINTS = {
   youtube: 'Paste a channel link or @handle',
+  telegram: 'Paste a public channel link',
 };
 
 // Same favicon approach as ArticleCard.jsx.
@@ -36,7 +37,7 @@ function CatalogIcon({ domain, name }) {
 
 /**
  * Browsable list of ready-made sources. Source cards call onPickFeedUrl(feedUrl, name);
- * helper cards (youtube) call onPickHelper(kind).
+ * helper cards (youtube, telegram) call onPickHelper(kind).
  */
 export default function Catalog({ onPickFeedUrl, onPickHelper }) {
   const [catalog, setCatalog] = useState(null);

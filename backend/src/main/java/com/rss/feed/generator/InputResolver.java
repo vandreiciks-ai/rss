@@ -1,9 +1,12 @@
 package com.rss.feed.generator;
 
+import com.rss.feed.TelegramChannel;
+
 import java.net.URI;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.util.Locale;
+import java.util.Optional;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -21,7 +24,7 @@ public final class InputResolver {
 
     public enum InputKind {
         DIRECT_FEED, WEBSITE, YOUTUBE_CHANNEL, YOUTUBE_PLAYLIST, YOUTUBE_HANDLE,
-        SUBREDDIT, REDDIT_USER, KEYWORD_SEARCH
+        SUBREDDIT, REDDIT_USER, KEYWORD_SEARCH, TELEGRAM_CHANNEL
     }
 
     public record SearchRegion(String country, String lang) {}
@@ -54,7 +57,7 @@ public final class InputResolver {
     public static Resolution classify(String input, SearchRegion region) {
         String value = input == null ? "" : input.trim();
         if (value.isEmpty()) {
-            throw new IllegalArgumentException("Enter a website, feed URL or YouTube channel");
+            throw new IllegalArgumentException("Enter a website, feed URL, YouTube channel or Telegram channel");
         }
         if (value.length() > MAX_LENGTH) {
             throw new IllegalArgumentException("Input is too long (max 500 characters)");
@@ -113,6 +116,13 @@ public final class InputResolver {
         String host = uri.getHost();
         if (host == null) {
             return website(url);
+        }
+        if (TelegramChannel.isPrivateLink(uri)) {
+            throw new IllegalArgumentException(TelegramChannel.PRIVATE_LINK_MESSAGE);
+        }
+        Optional<String> telegram = TelegramChannel.channelFromUrl(uri);
+        if (telegram.isPresent()) {
+            return new Resolution(InputKind.TELEGRAM_CHANNEL, TelegramChannel.previewUrl(telegram.get()), null);
         }
         host = host.toLowerCase(Locale.ROOT);
         String path = uri.getRawPath() == null ? "" : uri.getRawPath();

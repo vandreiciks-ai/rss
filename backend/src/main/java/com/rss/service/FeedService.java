@@ -7,6 +7,7 @@ import com.rss.entity.Feed;
 import com.rss.entity.FeedRules;
 import com.rss.feed.FeedApiService;
 import com.rss.feed.FeedException;
+import com.rss.feed.TelegramChannel;
 import com.rss.feed.model.FeedModels.FeedEntry;
 import com.rss.feed.model.FeedModels.ParsedFeed;
 import com.rss.repository.ArticleRepository;
@@ -20,6 +21,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.net.URI;
+import java.net.URISyntaxException;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.time.Instant;
@@ -193,6 +195,19 @@ public class FeedService {
         }
         if (normalized.length() > 500) {
             throw new IllegalArgumentException("URL is too long (max 500 characters)");
+        }
+        // t.me/x, t.me/s/x and telegram.me/x are one feed: the public preview page.
+        try {
+            URI uri = new URI(normalized);
+            if (TelegramChannel.isPrivateLink(uri)) {
+                throw new IllegalArgumentException(TelegramChannel.PRIVATE_LINK_MESSAGE);
+            }
+            Optional<String> channel = TelegramChannel.channelFromUrl(uri);
+            if (channel.isPresent()) {
+                return TelegramChannel.previewUrl(channel.get());
+            }
+        } catch (URISyntaxException ignored) {
+            // not a parseable URI: leave as submitted
         }
         return normalized;
     }

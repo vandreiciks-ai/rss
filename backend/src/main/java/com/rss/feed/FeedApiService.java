@@ -24,6 +24,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CompletionException;
 import java.util.concurrent.ExecutorService;
@@ -42,13 +43,15 @@ public class FeedApiService {
 
     private final FeedFetcher fetcher;
     private final FeedParser parser;
+    private final TelegramParser telegramParser;
     private final int maxCombineFeeds;
     private final ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor();
 
-    public FeedApiService(FeedFetcher fetcher, FeedParser parser,
+    public FeedApiService(FeedFetcher fetcher, FeedParser parser, TelegramParser telegramParser,
                           @Value("${rss.combine.max-feeds:20}") int maxCombineFeeds) {
         this.fetcher = fetcher;
         this.parser = parser;
+        this.telegramParser = telegramParser;
         this.maxCombineFeeds = maxCombineFeeds;
     }
 
@@ -60,6 +63,9 @@ public class FeedApiService {
     /** Fetch and parse one feed without any filtering. */
     public ParsedFeed load(String url) {
         FeedFetcher.FetchResult result = fetcher.fetch(url);
+        if (TelegramChannel.isPreviewUrl(url)) {
+            return telegramParser.parse(result.body(), url.trim());
+        }
         return parser.parse(result.body(), url.trim());
     }
 
@@ -126,6 +132,20 @@ public class FeedApiService {
     // ---------------------------------------------------------------- feeds (detect)
 
     public DetectResult detect(String url) {
+        URI input = parseUri(url);
+        if (input != null) {
+            if (TelegramChannel.isPrivateLink(input)) {
+                throw new FeedException(TelegramChannel.PRIVATE_LINK_MESSAGE);
+            }
+            Optional<String> channel = TelegramChannel.channelFromUrl(input);
+            if (channel.isPresent()) {
+                String preview = TelegramChannel.previewUrl(channel.get());
+                ParsedFeed feed = load(preview);
+                return new DetectResult(feed.info().title(), List.of(preview),
+                        List.of(new DetectedFeed(feed.type(), feed.info().title(), preview)));
+            }
+        }
+
         FeedFetcher.FetchResult page = fetcher.fetch(url);
         String pageUrl = page.finalUri().toString();
 
@@ -171,6 +191,14 @@ public class FeedApiService {
 
         List<DetectedFeed> all = new ArrayList<>(found.values());
         return new DetectResult(pageTitle, all.stream().map(DetectedFeed::url).toList(), all);
+    }
+
+    private static URI parseUri(String url) {
+        try {
+            return url == null ? null : new URI(url.trim());
+        } catch (java.net.URISyntaxException e) {
+            return null;
+        }
     }
 
     private static Charset charsetOf(String contentType) {

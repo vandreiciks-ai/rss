@@ -151,7 +151,7 @@ export default function MyFeedsManager({ onChanged, onClose }) {
 
       <form className="manager-form" onSubmit={submit}>
         <label>
-          Feed or website URL
+          Feed, website or Telegram channel URL
           <input type="url" required value={url} onChange={(e) => setUrl(e.target.value)}
                  placeholder="https://example.com/feed.xml" />
         </label>

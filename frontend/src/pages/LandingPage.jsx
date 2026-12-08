@@ -6,17 +6,17 @@ import BrandLogo from '../components/BrandLogo';
 import SiteFooter from '../components/SiteFooter';
 import { faqPath, homePath, myHomePath } from '../router';
 
-const TITLE = 'RSS Feed Screen – Create RSS feeds from websites and YouTube';
+const TITLE = 'RSS Feed Screen – Create RSS feeds from websites, YouTube and Telegram';
 
 const TABS = [
   { id: 'generator', label: 'Generator' },
   { id: 'builder', label: 'Builder' },
 ];
 
-const HELPER_PREFILL = { youtube: 'youtube.com/@' };
+const HELPER_PREFILL = { youtube: 'youtube.com/@', telegram: 'https://t.me/' };
 
 const STEPS = [
-  { title: 'Paste', text: 'Enter a website address, a feed URL or a YouTube channel.' },
+  { title: 'Paste', text: 'Enter a website address, a feed URL, a YouTube channel or a public Telegram channel.' },
   { title: 'Preview and filter', text: 'Check the latest posts, then keep only what you want with simple filters.' },
   { title: 'Copy your feed link', text: 'Add the link to your RSS reader. New posts show up there on their own.' },
 ];
@@ -131,8 +131,8 @@ export default function LandingPage() {
         <section id="create" className="landing-hero" aria-labelledby="landing-title">
           <h1 id="landing-title">Turn any site into an RSS feed</h1>
           <p className="landing-lead">
-            Paste a website or a YouTube channel. Get a clean feed with filters and a link that
-            works in any reader.
+            Paste a website, a YouTube channel or a public Telegram channel. Get a clean feed with
+            filters and a link that works in any reader.
           </p>
           <ul className="landing-badges" aria-label="Highlights">
             <li>Free</li>

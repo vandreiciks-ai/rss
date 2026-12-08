@@ -21,7 +21,7 @@ const GROUPS = [
       },
       {
         q: 'What does RSS Feed Screen do?',
-        a: 'It turns a website or a YouTube channel into a clean feed. You preview the latest posts, filter out what you do not want, and get a link that works in any feed reader. Many sites already publish a feed; for those, RSS Feed Screen finds it for you and adds filters and a stable link.',
+        a: 'It turns a website, a YouTube channel or a public Telegram channel into a clean feed. You preview the latest posts, filter out what you do not want, and get a link that works in any feed reader. Many sites already publish a feed; for those, RSS Feed Screen finds it for you and adds filters and a stable link.',
       },
       {
         q: 'Do I need an account?',
@@ -29,7 +29,7 @@ const GROUPS = [
       },
       {
         q: 'How do I create my first feed?',
-        a: 'On the home page, paste a website address, a feed URL or a YouTube channel into the box and press "Create feed". The feed is saved to My feeds straight away and you see a preview. Add filters if you like, then copy the feed link into your reader.',
+        a: 'On the home page, paste a website address, a feed URL, a YouTube channel or a public Telegram channel into the box and press "Create feed". The feed is saved to My feeds straight away and you see a preview. Add filters if you like, then copy the feed link into your reader.',
       },
       {
         q: 'Where do I find my feeds?',
@@ -43,7 +43,11 @@ const GROUPS = [
     items: [
       {
         q: 'Which sites work?',
-        a: 'Sites that publish an RSS, Atom or JSON feed. RSS Feed Screen looks for the feed links in the page and tries common feed addresses. YouTube channels work with a channel link or an @handle, and YouTube playlists work too.',
+        a: 'Sites that publish an RSS, Atom or JSON feed. RSS Feed Screen looks for the feed links in the page and tries common feed addresses. YouTube channels work with a channel link or an @handle, and YouTube playlists work too. Public Telegram channels work as well.',
+      },
+      {
+        q: 'Can I follow a Telegram channel?',
+        a: 'Yes, if it is a public channel. Paste its link, for example t.me/telegram, and you get a feed of its latest posts with text, images and a link to each post. Private channels, groups and invite links can\'t be followed. A few channels turn off their public web preview; those can\'t be followed either.',
       },
       {
         q: 'Why can I not add Reddit?',
@@ -51,11 +55,11 @@ const GROUPS = [
       },
       {
         q: 'Why not Instagram, TikTok, Facebook, LinkedIn or X?',
-        a: 'These networks do not offer open feeds, so there is no reliable way to follow them in a feed reader.',
+        a: 'These networks do not offer open feeds, so there is no reliable way to follow them in a feed reader. Public Telegram channels are the exception and are supported.',
       },
       {
         q: 'Can I follow a keyword or a news search?',
-        a: 'Not at the moment. You add a specific site, feed or YouTube channel, and then use keyword filters to narrow it down.',
+        a: 'Not at the moment. You add a specific site, feed, YouTube channel or public Telegram channel, and then use keyword filters to narrow it down.',
       },
       {
         q: 'What if no feed is found?',
@@ -63,7 +67,7 @@ const GROUPS = [
       },
       {
         q: 'What is the catalog?',
-        a: 'The "Browse sources" section on the home page lists ready-made sources. Pick one to fill the box automatically, or choose a helper (for example YouTube) to build your own address.',
+        a: 'The "Browse sources" section on the home page lists ready-made sources. Pick one to fill the box automatically, or choose a helper (for example YouTube or Telegram) to build your own address.',
       },
     ],
   },
