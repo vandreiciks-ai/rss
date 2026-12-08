@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import rssService from '../services/rssService';
 import { myFeedPath } from '../router';
+import ConfirmDrawer from './ConfirmDrawer';
 import FeedRulesForm from './FeedRulesForm';
 import LinkRow from './LinkRow';
 import PlanUsage from './PlanUsage';
@@ -70,6 +71,7 @@ export default function MyFeedsManager({ onChanged, onClose }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(null);
   const [rulesFeed, setRulesFeed] = useState(null);
+  const [removing, setRemoving] = useState(null);
 
   const [plan, setPlan] = useState(null);
 
@@ -108,13 +110,7 @@ export default function MyFeedsManager({ onChanged, onClose }) {
     run(() => rssService.reorderMyFeeds(next.map((f) => f.feedId)));
   };
 
-  const remove = (feed) => {
-    const lastInTopic = feeds.filter((x) => x.topic === feed.topic).length === 1;
-    const message = `Remove "${feed.title}" from your feeds? Its rules will be deleted.`
-      + (lastInTopic ? ` It is the only feed in "${feed.topic}", so that section and its public links will be empty.` : '');
-    if (!window.confirm(message)) return;
-    run(() => rssService.removeMyFeed(feed.feedId));
-  };
+  const lastInTopic = removing && feeds.filter((x) => x.topic === removing.topic).length === 1;
 
   const submit = (e) => {
     e.preventDefault();
@@ -203,6 +199,21 @@ export default function MyFeedsManager({ onChanged, onClose }) {
                        onClose={() => { setRulesFeed(null); onChanged(); }} />
       )}
 
+      {removing && (
+        <ConfirmDrawer
+          title="Remove feed?"
+          subtitle={removing.title}
+          confirmLabel="Remove feed"
+          danger
+          busy={busy}
+          onCancel={() => setRemoving(null)}
+          onConfirm={() => { const f = removing; setRemoving(null); run(() => rssService.removeMyFeed(f.feedId)); }}>
+          <p>“{removing.title}” will be removed from My feeds. Its rules will be deleted. This can't be undone.</p>
+          {lastInTopic && <p className="confirm-warning">It is the only feed in “{removing.topic}”, so that section and its public links will be empty.</p>}
+          <p className="manager-note">You can add the feed again later; it starts with default rules.</p>
+        </ConfirmDrawer>
+      )}
+
       {feeds.length > 0 ? (
         <>
         <table className="feed-table">
@@ -226,7 +237,7 @@ export default function MyFeedsManager({ onChanged, onClose }) {
                   </button>
                   <button type="button" className="btn" disabled={busy}
                           aria-label={`Remove ${f.title}`}
-                          onClick={() => remove(f)}>
+                          onClick={() => setRemoving(f)}>
                     Remove
                   </button>
                 </td>
