@@ -106,9 +106,9 @@ pages, or `/feeds`.
 | GET | `/me/sections?limit=8` | One section per visitor topic |
 | GET | `/me/articles?topic=&feedId=&page=0&limit=24` | Visitor's articles, newest first |
 
-Free plan: up to 10 feeds per visitor (`rss.visitor.max-feeds`). Adding more returns 409 with
+Free plan: up to 15 feeds per visitor (`rss.visitor.max-feeds`). Adding more returns 409 with
 `code: "feed_limit"`; `GET /me/plan` returns `{ plan, maxFeeds, usedFeeds }`.
-Limits (`application.properties`): `rss.visitor.max-feeds=10`, `rss.visitor.adds-per-hour-per-ip=10`.
+Limits (`application.properties`): `rss.visitor.max-feeds=15`, `rss.visitor.adds-per-hour-per-ip=10`.
 A daily job deletes visitors not seen for `rss.visitor.inactive-days=180` days and visitor feeds nobody follows.
 Feeds are tied to the browser: clearing cookies or using another device starts a new, empty visitor.
 

@@ -6,7 +6,7 @@ import { faqPath, homePath, myHomePath } from '../router';
 const TITLE = 'FAQ – RSS Feed Screen';
 
 // Numbers below mirror backend/src/main/resources/application.properties and Builder.jsx:
-// rss.visitor.max-feeds=10, rss.visitor.adds-per-hour-per-ip=10, rss.visitor.inactive-days=180,
+// rss.visitor.max-feeds=15, rss.visitor.adds-per-hour-per-ip=10, rss.visitor.inactive-days=180,
 // rss.generate.resolves-per-hour-per-ip=30, rss.public.max-items=50, rss.public.cache-seconds=300,
 // rss.refresh.interval-ms=900000 (15 min), rss.retention-days=7, rss.section.max-per-source=2,
 // Builder MAX_SOURCES=10.
@@ -151,7 +151,7 @@ const GROUPS = [
     items: [
       {
         q: 'How many feeds can I follow?',
-        a: 'The free plan lets you follow up to 10 feeds, with filters and public links included.',
+        a: 'The free plan lets you follow up to 15 feeds, with filters and public links included.',
       },
       {
         q: 'What happens at the limit?',

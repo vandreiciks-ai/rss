@@ -64,7 +64,7 @@ public class MyFeedService {
                          ArticleRepository articleRepository,
                          FeedService feedService,
                          SubscriptionRulesLoader rulesLoader,
-                         @Value("${rss.visitor.max-feeds:10}") int maxFeedsPerVisitor,
+                         @Value("${rss.visitor.max-feeds:15}") int maxFeedsPerVisitor,
                          @Value("${rss.visitor.adds-per-hour-per-ip:10}") int addsPerHourPerIp,
                          @Value("${rss.dedup.threshold:0.8}") double dedupThreshold,
                          @Value("${rss.section.max-per-source:2}") int maxPerSource,

@@ -28,7 +28,7 @@ const FAQ = [
   },
   {
     q: 'Is it free?',
-    a: 'Yes. The free plan lets you follow up to 10 feeds, with filters and public links included. A paid plan with more feeds is planned.',
+    a: 'Yes. The free plan lets you follow up to 15 feeds, with filters and public links included. A paid plan with more feeds is planned.',
   },
   {
     q: 'Do I need an account?',
