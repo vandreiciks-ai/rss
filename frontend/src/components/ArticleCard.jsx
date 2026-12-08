@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { myFeedPath } from '../router';
+import { useOpenStories } from '../linkTarget';
 
 function faviconUrl(domain) {
   return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64`;
@@ -46,6 +47,7 @@ function timeAgo(iso) {
  * Without `personal` there is no source page, so the source is plain text.
  */
 export default function ArticleCard({ article, showTime = false, showTopic = false, personal = false }) {
+  const openStories = useOpenStories();
   const sourceContent = (
     <>
       <SourceBadge domain={article.sourceDomain} name={article.sourceName} />
@@ -68,7 +70,8 @@ export default function ArticleCard({ article, showTime = false, showTopic = fal
       )}
       <div className="card-body">
         <h3 className="card-title">
-          <a className="card-link" href={article.link} rel="noopener noreferrer">
+          <a className="card-link" href={article.link}
+             target={openStories === 'new' ? '_blank' : undefined} rel="noopener noreferrer">
             {article.title}
           </a>
         </h3>

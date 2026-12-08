@@ -308,3 +308,12 @@
 /* Cookie consent */
 .consent-banner { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); width: calc(100% - 32px); max-width: 720px; box-sizing: border-box; background: #fff; border: 1px solid #d7d7db; border-radius: 10px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18); padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; z-index: 900; font-size: 14px; }
 .consent-actions { display: flex; gap: 8px; margin-left: auto; }
+
+.my-feeds-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+.my-feeds-head .manager-title { margin: 0; }
+.open-stories { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #5b5b66; }
+.open-stories .seg { border: 1px solid #c8c8d0; background: #fff; color: #15141a; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.open-stories .seg:first-of-type { border-radius: 6px 0 0 6px; }
+.open-stories .seg:last-of-type { border-radius: 0 6px 6px 0; border-left: 0; }
+.open-stories .seg-on { background: #0060df; border-color: #0060df; color: #fff; }
+.open-stories .seg:focus-visible { outline: 2px solid #0060df; outline-offset: 2px; }

@@ -4,6 +4,7 @@ import TopicSection, { ARTICLES_PER_SECTION } from './TopicSection';
 import TopicPage from './TopicPage';
 import MyFeedsManager from './MyFeedsManager';
 import BrandLogo from './BrandLogo';
+import OpenStoriesSwitch from './OpenStoriesSwitch';
 import { currentRoute, homePath, myHomePath, onLocationChange } from '../router';
 import { openConsentSettings } from '../analytics';
 import { installScrollMemory, restoreScroll, takeSavedScroll } from '../scrollMemory';
@@ -94,7 +95,10 @@ export default function ReaderApp() {
                 <MyFeedsManager onChanged={load} onClose={() => setManageOpen(false)} />
               </div>
             )}
-            <h2 className="manager-title">My feeds</h2>
+            <div className="my-feeds-head">
+              <h2 className="manager-title">My feeds</h2>
+              <OpenStoriesSwitch />
+            </div>
             {mySections.map((section) => (
               <TopicSection
                 key={`my:${section.topic}`}

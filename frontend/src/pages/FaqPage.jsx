@@ -35,6 +35,10 @@ const GROUPS = [
         q: 'Where do I find my feeds?',
         a: 'Open "My feeds" in the menu (the /my page). Use "Manage my feeds" there to add feeds, set filters, remove feeds or get their public links.',
       },
+      {
+        q: 'Can stories open in the same tab?',
+        a: 'Yes. Stories open in a new tab by default. Use the "Open stories" switch at the top of My feeds to open them in the same tab instead; your choice is saved in this browser.',
+      },
     ],
   },
   {
