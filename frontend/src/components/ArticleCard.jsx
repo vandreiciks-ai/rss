@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { myFeedPath } from '../router';
 import { useOpenStories } from '../linkTarget';
+import { safeHttpUrl } from '../safeUrl';
 
 function faviconUrl(domain) {
   return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64`;
@@ -48,6 +49,8 @@ function timeAgo(iso) {
  */
 export default function ArticleCard({ article, showTime = false, showTopic = false, personal = false }) {
   const openStories = useOpenStories();
+  const link = safeHttpUrl(article.link);
+  const image = safeHttpUrl(article.imageUrl);
   const sourceContent = (
     <>
       <SourceBadge domain={article.sourceDomain} name={article.sourceName} />
@@ -56,10 +59,10 @@ export default function ArticleCard({ article, showTime = false, showTopic = fal
   );
   return (
     <article className="card">
-      {article.imageUrl ? (
+      {image ? (
         <img
           className="card-image"
-          src={article.imageUrl}
+          src={image}
           alt=""
           loading="lazy"
           referrerPolicy="no-referrer"
@@ -70,8 +73,8 @@ export default function ArticleCard({ article, showTime = false, showTopic = fal
       )}
       <div className="card-body">
         <h3 className="card-title">
-          <a className="card-link" href={article.link}
-             target={openStories === 'new' ? '_blank' : undefined} rel="noopener noreferrer">
+          <a className="card-link" href={link || undefined}
+             target={link && openStories === 'new' ? '_blank' : undefined} rel="noopener noreferrer">
             {article.title}
           </a>
         </h3>

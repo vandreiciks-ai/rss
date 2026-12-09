@@ -127,7 +127,7 @@ public class GenerateController {
         checkResolveAllowed(request);
         ParsedFeed feed = feedApiService.load(feedUrl);
         List<PreviewItem> items = feed.entries().stream().limit(previewItems).map(GenerateController::toItem).toList();
-        return noStore(new PreviewResponse(feed.info().title(), feed.info().homepage(), items));
+        return noStore(new PreviewResponse(feed.info().title(), httpOrNull(feed.info().homepage()), items));
     }
 
     @PostMapping("/feeds")
@@ -161,7 +161,17 @@ public class GenerateController {
     private static PreviewItem toItem(FeedEntry e) {
         Instant published = e.timestamp() == null ? null : Instant.ofEpochSecond(e.timestamp());
         String image = e.image() == null ? null : e.image().url();
-        return new PreviewItem(e.title(), e.link(), e.description(), image, published);
+        return new PreviewItem(e.title(), httpOrNull(e.link()), e.description(), httpOrNull(image), published);
+    }
+
+    /** Returns the trimmed value only if it is an http(s) URL; javascript:, data: and the like become null. */
+    static String httpOrNull(String url) {
+        if (url == null) {
+            return null;
+        }
+        String u = url.trim();
+        String lower = u.toLowerCase(Locale.ROOT);
+        return lower.startsWith("http://") || lower.startsWith("https://") ? u : null;
     }
 
     private static <T> ResponseEntity<T> noStore(T body) {

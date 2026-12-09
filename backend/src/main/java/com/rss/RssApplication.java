@@ -16,6 +16,11 @@ public class RssApplication extends SpringBootServletInitializer {
     }
 
     public static void main(String[] args) {
+        // Make the JVM DNS cache explicit: UrlGuard resolves a host to check it, then the HTTP client
+        // resolves it again. With the same positive cache TTL both see the same answer for 60 s,
+        // which narrows the DNS rebinding window. (UrlGuard sets the same values for WAR deployments.)
+        java.security.Security.setProperty("networkaddress.cache.ttl", "60");
+        java.security.Security.setProperty("networkaddress.cache.negative.ttl", "10");
         SpringApplication.run(RssApplication.class, args);
     }
 }
